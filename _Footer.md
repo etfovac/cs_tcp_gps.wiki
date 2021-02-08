@@ -1,1 +1,1 @@
-[gps](https://github.com/etfovac/gps) is maintained by [etfovac](https://github.com/etfovac).
+[cs_tcp_gps](https://github.com/etfovac/cs_tcp_gps) is maintained by [etfovac](https://github.com/etfovac).
